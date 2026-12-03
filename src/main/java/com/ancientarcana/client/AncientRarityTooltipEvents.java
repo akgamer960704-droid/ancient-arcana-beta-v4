@@ -95,7 +95,8 @@ public class AncientRarityTooltipEvents {
         }
         if (ISpellContainer.isSpellContainer(stack)) {
             ISpellContainer container = ISpellContainer.get(stack);
-            for (SpellData data : container.getActiveSpells()) {
+            for (var slot : container.getActiveSpells()) {
+                SpellData data = slot.spellData();
                 if (data != null && data != SpellData.EMPTY && AncientSpellHelper.isAncientSpell(data.getSpell())) {
                     return true;
                 }

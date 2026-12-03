@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "ancient_arcana:item/ancient_spell_book_closed"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "ancient_arcana:item/ancient_spell_book"
+      }
+    },
+    "head": {
+      "parent": "ancient_arcana:item/ancient_spell_book_open"
+    }
+  }
+}

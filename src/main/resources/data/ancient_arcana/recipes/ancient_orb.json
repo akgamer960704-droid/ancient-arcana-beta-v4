@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:mana_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:ice_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:lightning_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:holy_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:ender_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:blood_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:evocation_upgrade_orb"
+    },
+    {
+      "item": "irons_spellbooks:nature_upgrade_orb"
+    }
+  ],
+  "result": {
+    "item": "ancient_arcana:ancient_orb",
+    "count": 1
+  }
+}

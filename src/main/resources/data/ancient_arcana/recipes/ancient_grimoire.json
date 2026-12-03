@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "ECE",
+    " E "
+  ],
+  "key": {
+    "E": {
+      "item": "irons_spellbooks:eldritch_manuscript"
+    },
+    "C": {
+      "item": "irons_spellbooks:netherite_spell_book"
+    }
+  },
+  "result": {
+    "item": "ancient_arcana:ancient_grimoire",
+    "count": 1
+  }
+}

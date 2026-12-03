@@ -1,0 +1,83 @@
+{
+  "ancient_cast": {
+    "sounds": [
+      "irons_spellbooks:eldritch_prepare"
+    ]
+  },
+  "spell_cast_bg": {
+    "sounds": [
+      {
+        "name": "ancient_arcana:spell_cast_bg",
+        "stream": true
+      }
+    ]
+  },
+  "disintegration_chant_male": {
+    "subtitle": "subtitle.ancient_arcana.disintegration_chant",
+    "sounds": [
+      {
+        "name": "ancient_arcana:disintegration_chant_male",
+        "stream": true
+      }
+    ]
+  },
+  "disintegration_chant_female": {
+    "subtitle": "subtitle.ancient_arcana.disintegration_chant",
+    "sounds": [
+      {
+        "name": "ancient_arcana:disintegration_chant_female",
+        "stream": true
+      }
+    ]
+  },
+  "disintegration_name_male": {
+    "subtitle": "subtitle.ancient_arcana.disintegration_name",
+    "sounds": [
+      {
+        "name": "ancient_arcana:disintegration_name_male",
+        "stream": false
+      }
+    ]
+  },
+  "disintegration_name_female": {
+    "subtitle": "subtitle.ancient_arcana.disintegration_name",
+    "sounds": [
+      {
+        "name": "ancient_arcana:disintegration_name_female",
+        "stream": false
+      }
+    ]
+  },
+  "disintegration_impact": {
+    "subtitle": "subtitle.ancient_arcana.disintegration_impact",
+    "sounds": [
+      "irons_spellbooks:divine_smite_cast",
+      "irons_spellbooks:black_hole_cast"
+    ]
+  },
+  "forgemaster_ambient": {
+    "sounds": [
+      {
+        "name": "ancient_arcana:forgemaster_bg",
+        "stream": true
+      }
+    ]
+  },
+  "grimoire_open": {
+    "sounds": [
+      "irons_spellbooks:equip_spell_book_1",
+      "irons_spellbooks:equip_spell_book_2"
+    ]
+  },
+  "grimoire_page_turn": {
+    "sounds": [
+      "minecraft:item/book/page_turn1",
+      "minecraft:item/book/page_turn2"
+    ]
+  },
+  "grimoire_disintegrate": {
+    "sounds": [
+      "irons_spellbooks:learn_eldritch_spell"
+    ]
+  }
+}

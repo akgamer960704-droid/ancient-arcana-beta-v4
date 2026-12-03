@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ancient_arcana:item/ancient_mana_upgrade_orb",
+    "layer1": "irons_spellbooks:item/upgrade_orb_swirl"
+  }
+}
